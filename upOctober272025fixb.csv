@@ -1,0 +1,5 @@
+﻿shortname,fullname,idnumber,category,visible,startdate,enddate,summary,format,newsitems,showgrades,showreports,enablecompletion,maxbytes,templatecourse
+EHSS-10-GREAT-251027E-T4BE,EHSS-10 Great Writing,EHSS-10-GREAT-251027E-T4BE,299,1,27.10.2025,20.01.2026,1,tiles,1,1,1,1,0,MODEL-EHSS-10-Writing
+EHSS-10-READ-251027E-T4BE,EHSS-10 Reading,EHSS-10-READ-251027E-T4BE,299,1,27.10.2025,20.01.2026,1,tiles,1,1,1,1,0,MODEL-EHSS-10-R
+EHSS-11-GREAT-251027E-T4BE,EHSS-11 Writing,EHSS-11-GREAT-251027E-T4BE,299,1,27.10.2025,20.01.2026,1,tiles,1,1,1,1,0,MODEL-EHSS-11-Writing
+EHSS-11-READ-251027E-T4BE,EHSS-11 Reading,EHSS-11-READ-251027E-T4BE,299,1,27.10.2025,20.01.2026,1,tiles,1,1,1,1,0,MODEL-EHSS-11-R
